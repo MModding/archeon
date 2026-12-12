@@ -1,10 +1,10 @@
 [versions]
 java = "25"
-minecraft = "26.2"
-fabric_loader = "0.19.3"
+minecraft = "26.4"
+fabric_loader = "0.20.1"
 
-fabric_api = "0.152.1+26.2"
-mmodding = "0.6.5-alpha+26.2"
+fabric_api = "0.169.3+26.4"
+mmodding = "0.10.11-alpha+26.4"
 
 [libraries]
 minecraft = { module = "com.mojang:minecraft", version.ref = "minecraft" }
@@ -14,6 +14,6 @@ fabric_api = { module = "net.fabricmc.fabric-api:fabric-api", version.ref = "fab
 mmodding = { module = "com.mmodding:mmodding-library", version.ref = "mmodding" }
 
 [plugins]
-fabric_loom = { id = "net.fabricmc.fabric-loom", version = "1.17-SNAPSHOT" }
+fabric_loom = { id = "net.fabricmc.fabric-loom", version = "1.19-SNAPSHOT" }
 mod_publish = { id = "me.modmuss50.mod-publish-plugin", version = "2.0.0" }
-mmodding_gradle = { id = "com.mmodding.gradle", version = "0.1.6-beta" }
+mmodding_gradle = { id = "com.mmodding.gradle", version = "0.1.8-beta" }
